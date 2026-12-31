@@ -20,4 +20,4 @@ Because Courtline GM does not collect any personal information from anyone, it d
 If we update this policy in the future (for example, when adding new features), we will post the revised version here and update the "Last updated" date above.
 
 ### Contact
-If you have any questions about this privacy policy, please contact us at: casualappsandgames@gmail.com
+If you have any questions about this privacy policy, please contact us at: [casualappsandgames@gmail.com](mailto:casualappsandgames@gmail.com)
